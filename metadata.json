@@ -1,0 +1,6 @@
+{
+  "name": "inwhatgrap",
+  "description": "منصة تواصل اجتماعي متكاملة تدمج انستغرام وواتساب: منشورات، ريلز، قصص، دردشات فورية، قروبات، ومكالمات صوتية وفيديو مجانية مع لوحة تحكم كاملة للمدير.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

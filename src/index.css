@@ -1,0 +1,105 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html,
+  body {
+    font-family: 'IBM Plex Sans Arabic', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    overflow-x: clip;
+    max-width: 100%;
+  }
+}
+
+/* Story ring gradient fusing Instagram coral-amber with WhatsApp emerald */
+.story-ring-gradient {
+  background: conic-gradient(from 140deg, #10b981, #06b6d4, #f43f5e, #f59e0b, #10b981);
+}
+
+/* Custom subtle scrollbars */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* PowerPoint-style Slide Transitions for Design Studio */
+@keyframes pptFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes pptFadeOut {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+@keyframes pptPushRightIn {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+@keyframes pptPushRightOut {
+  from { transform: translateX(0); }
+  to { transform: translateX(-100%); }
+}
+
+@keyframes pptPushLeftIn {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(0); }
+}
+@keyframes pptPushLeftOut {
+  from { transform: translateX(0); }
+  to { transform: translateX(100%); }
+}
+
+@keyframes pptPushUpIn {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+@keyframes pptPushUpOut {
+  from { transform: translateY(0); }
+  to { transform: translateY(-100%); }
+}
+
+@keyframes pptCoverIn {
+  from { transform: translateX(100%); box-shadow: -20px 0 40px rgba(0, 0, 0, 0.35); }
+  to { transform: translateX(0); box-shadow: none; }
+}
+@keyframes pptCoverOut {
+  from { opacity: 1; transform: scale(1); }
+  to { opacity: 0.55; transform: scale(0.96); }
+}
+
+@keyframes pptZoomIn {
+  from { opacity: 0; transform: scale(0.72); }
+  to { opacity: 1; transform: scale(1); }
+}
+@keyframes pptZoomOut {
+  from { opacity: 1; transform: scale(1); }
+  to { opacity: 0; transform: scale(1.16); }
+}
+
+@keyframes pptFlipIn {
+  0% { opacity: 0; transform: perspective(1200px) rotateY(90deg) scale(0.92); }
+  100% { opacity: 1; transform: perspective(1200px) rotateY(0deg) scale(1); }
+}
+@keyframes pptFlipOut {
+  0% { opacity: 1; transform: perspective(1200px) rotateY(0deg) scale(1); }
+  100% { opacity: 0; transform: perspective(1200px) rotateY(-90deg) scale(0.92); }
+}
+
+@keyframes pptWipeIn {
+  from { clip-path: inset(0 0 0 100%); }
+  to { clip-path: inset(0 0 0 0); }
+}
+
+@keyframes pptSplitIn {
+  from { clip-path: inset(0 50% 0 50%); opacity: 0.7; }
+  to { clip-path: inset(0 0 0 0); opacity: 1; }
+}
+
+.ppt-anim-layer {
+  animation-fill-mode: both;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform, opacity, clip-path;
+}
